@@ -1,30 +1,21 @@
-# Debjit Bhattacharya
+## Hi, I'm Debjit.
 
-Final-year B.Tech (Hons) Computer Science student at UPES Dehradun, graduating in 2027.
-I build backend and systems software in Python, mostly on Linux, and I'm currently learning Fast API.
+Backend developer who likes building things and figuring out how they work.
 
-## Projects
+[LinkedIn](https://www.linkedin.com/in/debjit-bhattacharya-0912172a1/) · [Email](mailto:debjit2807@gmail.com)
 
-### [Pi-Wall](https://github.com/Debjit28/Pi-Wall)
-A proxy firewall and intrusion detection system that runs on a Raspberry Pi Zero 2W. Built in Python as a team project, with rule-based filtering, anomaly detection using Isolation Forest, and SQLite logging.
+<table>
+  <tr>
+    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Debjit28&theme=tokyonight" alt="GitHub stats" /></td>
+    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Debjit28&theme=tokyonight" alt="Top languages by repo" /></td>
+  </tr>
+</table>
 
-### AI Coding Harness *(in development)*
-A backend that runs coding agents inside isolated Docker sandboxes and streams what they are doing to a web UI. Built with FastAPI and Postgres.
+`Python` `FastAPI` `JavaScript` `React` `PostgreSQL` `Go` `Java`
 
-### RiskBridge *(in development)*
-An open-source compliance tool that aims to map Wazuh and cloud logs to NIST and ISO controls, collect evidence, and suggest fixes in plain language.
+#### Recent Projects
 
-### Network Observability Dashboard
-A FastAPI and Scapy dashboard that discovers devices on a network and can block them through iptables.
-
-## Tools I work with
-
-- **Languages:** Python, JavaScript, HTML/CSS; learning Go
-- **Backend and data:** FastAPI, SQLite, PostgreSQL
-- **Systems:** Linux, NixOS, Docker, Raspberry Pi
-
-My daily setup is a flake-based NixOS configuration.
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/debjit-bhattacharya-0912172a1/) · [GitHub](https://github.com/Debjit28)
+- [CNAC](https://github.com/Debjit28/CNAC-Cloud-Native-AI-Coding-Harness.) — Cloud-native AI coding harness with sandboxed agents *(in progress)*
+- [RiskBridge](https://github.com/Debjit28/Risk_Bridge) — Maps security logs to NIST and ISO controls using RAG *(in progress)*
+- [Sprig-DB](https://github.com/Debjit28/sprig-db) — Document database written in Go on top of bbolt
+- [Pi-Wall](https://github.com/Debjit28/Pi-Wall) — Proxy firewall and IDS for Raspberry Pi, built as a team
