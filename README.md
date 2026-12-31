@@ -1,21 +1,39 @@
-## Hi, I'm Debjit.
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=Debjit28&theme=github-dark" alt="Debjit Bhattacharya" width="100%" />
+</p>
 
-Backend developer who likes building things and figuring out how they work.
+## Hi, I'm Debjit
 
-[LinkedIn](https://www.linkedin.com/in/debjit-bhattacharya-0912172a1/) · [Email](mailto:debjit2807@gmail.com)
+Final-year B.Tech (Hons) CSE student at UPES Dehradun, class of 2027. I'm focused on **backend development with FastAPI**.
 
-<table>
-  <tr>
-    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Debjit28&theme=tokyonight" alt="GitHub stats" /></td>
-    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Debjit28&theme=tokyonight" alt="Top languages by repo" /></td>
-  </tr>
-</table>
+- **Building:** a cloud-native AI coding harness with a FastAPI backend
+- **Learning:** FastAPI with Postgres, Docker and Nginx, plus Go and system design
+- **Daily setup:** NixOS with flakes
 
-`Python` `FastAPI` `JavaScript` `React` `PostgreSQL` `Go` `Java`
+## FastAPI project: AI Coding Harness (in progress)
 
-#### Recent Projects
+A backend that runs coding agents inside isolated Docker sandboxes.
 
-- [CNAC](https://github.com/Debjit28/CNAC-Cloud-Native-AI-Coding-Harness.) — Cloud-native AI coding harness with sandboxed agents *(in progress)*
-- [RiskBridge](https://github.com/Debjit28/Risk_Bridge) — Maps security logs to NIST and ISO controls using RAG *(in progress)*
-- [Sprig-DB](https://github.com/Debjit28/sprig-db) — Document database written in Go on top of bbolt
-- [Pi-Wall](https://github.com/Debjit28/Pi-Wall) — Proxy firewall and IDS for Raspberry Pi, built as a team
+- **API:** FastAPI
+- **Sandbox:** Docker containers
+- **Data:** Neon Postgres
+
+## Stack
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=Debjit28&theme=github-dark" alt="Tech stack" width="100%" />
+</p>
+
+## GitHub activity
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=Debjit28&theme=github-dark" alt="GitHub stats" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=Debjit28&theme=github-dark&style=snake" alt="Contribution snake" width="100%" />
+</p>
+
+## Contact
+
+[LinkedIn](https://linkedin.com/in/debjit-bhattacharya-0912172a1) · [Email](mailto:debjit2807@gmail.com)
