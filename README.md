@@ -30,10 +30,6 @@ A backend that runs coding agents inside isolated Docker sandboxes.
   <img src="https://www.gitskins.com/api/section/stats?username=Debjit28&theme=github-dark" alt="GitHub stats" width="100%" />
 </p>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=Debjit28&theme=github-dark&style=snake" alt="Contribution snake" width="100%" />
-</p>
-
 ## Contact
 
 [LinkedIn](https://linkedin.com/in/debjit-bhattacharya-0912172a1) · [Email](mailto:debjit2807@gmail.com)
